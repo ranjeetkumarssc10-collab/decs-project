@@ -1,0 +1,109 @@
+loadgen 1 5
+{
+create stage:
+Avg Latency: 9056.39 us
+Avg Throughput: 110.417 req/sec
+CPU utilization 35.0468%
+Disk utilization I/O 72.8667%
+
+Read  stage:
+Avg Latency: 887.907 us
+Avg Throughput: 1125.22 req/sec
+CPU utilization: 48.9817%
+Disk utilization I/O: 0.637%
+
+Delete stage:
+Avg Latency: 1028.72 us
+Avg Throughput: 971.343 req/sec
+CPU utilization 49.3616%
+Disk utilization I/O 5.41167%
+}
+
+->loadgen 2 5
+{
+    create stage:
+    Avg Latency: 12166.7 us
+    Avg Throughput: 164.37 req/sec
+    CPU utilization 39.4143%
+    Disk utilization I/O 79.1003%
+
+    Read stage:
+    Avg Latency: 1284.84 us
+    Avg Throughput: 1555.6 req/sec
+    CPU utilization 79.7358%
+    Disk utilization I/O 0.746333%
+
+  Delete stage:
+    Avg Latency: 1624.39 us
+    Avg Throughput: 1230.52 req/sec
+    CPU utilization 80.4599%
+    Disk utilization I/O 6.13467%
+}
+
+
+->loadgen 3 5
+{
+  create stage:
+  Avg Latency: 13357 us
+  Avg Throughput: 224.587 req/sec
+  CPU utilization 27.2358%
+Disk utilization I/O 80.3807%
+
+  Read stage:
+  Avg Latency: 5596.14 us
+  Avg Throughput: 536.214 req/sec
+  CPU utilization 30.9698%
+Disk utilization I/O 0.660667%
+
+  Delete stage:
+  Avg Latency: 2991.1 us
+Avg Throughput: 1002.65 req/sec
+CPU utilization 53.7293%
+Disk utilization I/O 4.74133%
+
+}
+
+->loadgen 4 5
+{
+ create stage:
+Avg Latency: 14041.1 us
+Avg Throughput: 284.863 req/sec
+CPU utilization 45.0044%
+Disk utilization I/O 85.0803%
+
+ read stage:
+Avg Latency: 2538.12 us
+Avg Throughput: 1575.32 req/sec
+CPU utilization 90.1286%
+Disk utilization I/O 0.817333%
+
+ Delete stage:
+Avg Latency: 2730.12 us
+Avg Throughput: 1464.53 req/sec
+CPU utilization 89.048%
+Disk utilization I/O 6.846%
+}
+
+->loadgen 5 5
+{
+  create stage:
+Avg Latency: 14459.5 us
+Avg Throughput: 345.777 req/sec
+CPU utilization 57.9753%
+Disk utilization I/O 85.763%
+
+  Read stage:
+Avg Latency: 28535.8 us
+Avg Throughput: 175.224 req/sec
+CPU utilization 92.5516%
+Disk utilization I/O 0.742333%
+
+  Delete stage:
+Avg Latency: 5986.45 us
+Avg Throughput: 835.395 req/sec
+CPU utilization 47.6341%
+Disk utilization I/O 6.05833%
+}
+
+
+
